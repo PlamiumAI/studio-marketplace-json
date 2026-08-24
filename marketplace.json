@@ -1,0 +1,64 @@
+[
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-base-BF16.gguf", "name": "ACE-Step 1.5 Base (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-base-Q4_K_M.gguf", "name": "ACE-Step 1.5 Base (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-base-Q5_K_M.gguf", "name": "ACE-Step 1.5 Base (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-base-Q6_K.gguf", "name": "ACE-Step 1.5 Base (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-base-Q8_0.gguf", "name": "ACE-Step 1.5 Base (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sft-BF16.gguf", "name": "ACE-Step 1.5 SFT (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sft-Q4_K_M.gguf", "name": "ACE-Step 1.5 SFT (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sft-Q5_K_M.gguf", "name": "ACE-Step 1.5 SFT (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sft-Q6_K.gguf", "name": "ACE-Step 1.5 SFT (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sft-Q8_0.gguf", "name": "ACE-Step 1.5 SFT (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sftturbo50-BF16.gguf", "name": "ACE-Step 1.5 SFT Turbo50 (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sftturbo50-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-sftturbo50-Q8_0.gguf", "name": "ACE-Step 1.5 SFT Turbo50 (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sftturbo50-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-BF16.gguf", "name": "ACE-Step 1.5 Turbo (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-Q4_K_M.gguf", "name": "ACE-Step 1.5 Turbo (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-Q5_K_M.gguf", "name": "ACE-Step 1.5 Turbo (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-Q6_K.gguf", "name": "ACE-Step 1.5 Turbo (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-Q8_0.gguf", "name": "ACE-Step 1.5 Turbo (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-continuous-BF16.gguf", "name": "ACE-Step 1.5 Turbo Continuous (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-continuous-Q4_K_M.gguf", "name": "ACE-Step 1.5 Turbo Continuous (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-continuous-Q5_K_M.gguf", "name": "ACE-Step 1.5 Turbo Continuous (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-continuous-Q6_K.gguf", "name": "ACE-Step 1.5 Turbo Continuous (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-continuous-Q8_0.gguf", "name": "ACE-Step 1.5 Turbo Continuous (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift1-BF16.gguf", "name": "ACE-Step 1.5 Turbo Shift1 (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift1-Q4_K_M.gguf", "name": "ACE-Step 1.5 Turbo Shift1 (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift1-Q5_K_M.gguf", "name": "ACE-Step 1.5 Turbo Shift1 (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift1-Q6_K.gguf", "name": "ACE-Step 1.5 Turbo Shift1 (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift1-Q8_0.gguf", "name": "ACE-Step 1.5 Turbo Shift1 (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift3-BF16.gguf", "name": "ACE-Step 1.5 Turbo Shift3 (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift3-Q4_K_M.gguf", "name": "ACE-Step 1.5 Turbo Shift3 (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift3-Q5_K_M.gguf", "name": "ACE-Step 1.5 Turbo Shift3 (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift3-Q6_K.gguf", "name": "ACE-Step 1.5 Turbo Shift3 (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-turbo-shift3-Q8_0.gguf", "name": "ACE-Step 1.5 Turbo Shift3 (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-base-BF16.gguf", "name": "ACE-Step 1.5 XL Base (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-base-Q4_K_M.gguf", "name": "ACE-Step 1.5 XL Base (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-base-Q5_K_M.gguf", "name": "ACE-Step 1.5 XL Base (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-base-Q6_K.gguf", "name": "ACE-Step 1.5 XL Base (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-base-Q8_0.gguf", "name": "ACE-Step 1.5 XL Base (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sft-BF16.gguf", "name": "ACE-Step 1.5 XL SFT (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sft-Q4_K_M.gguf", "name": "ACE-Step 1.5 XL SFT (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sft-Q5_K_M.gguf", "name": "ACE-Step 1.5 XL SFT (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sft-Q6_K.gguf", "name": "ACE-Step 1.5 XL SFT (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sft-Q8_0.gguf", "name": "ACE-Step 1.5 XL SFT (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sftturbo50-BF16.gguf", "name": "ACE-Step 1.5 XL SFT Turbo50 (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sftturbo50-Q4_K_M.gguf", "name": "ACE-Step 1.5 XL SFT Turbo50 (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sftturbo50-Q5_K_M.gguf", "name": "ACE-Step 1.5 XL SFT Turbo50 (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sftturbo50-Q6_K.gguf", "name": "ACE-Step 1.5 XL SFT Turbo50 (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-sftturbo50-Q8_0.gguf", "name": "ACE-Step 1.5 XL SFT Turbo50 (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q8_0.gguf"},
+
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-turbo-BF16.gguf", "name": "ACE-Step 1.5 XL Turbo (BF16)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-BF16.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-turbo-Q4_K_M.gguf", "name": "ACE-Step 1.5 XL Turbo (Q4_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q4_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-turbo-Q5_K_M.gguf", "name": "ACE-Step 1.5 XL Turbo (Q5_K_M)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q5_K_M.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-turbo-Q6_K.gguf", "name": "ACE-Step 1.5 XL Turbo (Q6_K)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q6_K.gguf"},
+  {"engine": "acestep.cpp", "gguf": "acestep-v15-xl-turbo-Q8_0.gguf", "name": "ACE-Step 1.5 XL Turbo (Q8_0)", "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q8_0.gguf"}
+]
