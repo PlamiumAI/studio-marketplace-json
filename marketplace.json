@@ -1,344 +1,1386 @@
 [
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-base-BF16.gguf",
-        "name": "ACE-Step 1.5 Base (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-BF16.gguf"
+  {
+    "engine": "audio.cpp",
+    "model": "ace_music_v1_flash",
+    "folder": "ace_music_v1_flash",
+    "group": "ACE Music v1 Flash",
+    "name": "ACE Music v1 Flash (Q4_0)",
+    "gguf": "ace-music-v1-flash-q4_0.gguf",
+    "url": "https://huggingface.co/audio-cpp/ACE-Music-V1-Flash-GGUF/resolve/992ec990d757354e82d0854ef2a00e7950a8c6c6/ace-music-v1-flash-q4_0.gguf",
+    "quant": "q4_0",
+    "default": false,
+    "role": "main",
+    "product": "ace-music-v1-flash",
+    "listing": {
+      "title": "ACE Music v1 Flash",
+      "benefit": "Write the lyrics. Hear the song take shape.",
+      "description": "Preview vocals and backing tracks as the audio renders. Guide the melody with an ABC score or let the model write one.",
+      "tags": [
+        "Live preview",
+        "Lyrics",
+        "Up to 10 min"
+      ],
+      "color": "#ff775b",
+      "art": 1,
+      "featured": true,
+      "badge": "Our pick",
+      "credit": {
+        "text": "ACE Music",
+        "url": "https://acemusic.ai",
+        "note": "PlamiumAI Studio is not affiliated with acemusic.ai."
+      },
+      "license": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE"
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-base-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 Base (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q4_K_M.gguf"
+    "size": 4889678528,
+    "variant": "Q4_0",
+    "note": "Lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "ace_music_v1_flash",
+    "folder": "ace_music_v1_flash",
+    "group": "ACE Music v1 Flash",
+    "name": "ACE Music v1 Flash (Q8_0)",
+    "gguf": "ace-music-v1-flash-q8_0.gguf",
+    "url": "https://huggingface.co/audio-cpp/ACE-Music-V1-Flash-GGUF/resolve/992ec990d757354e82d0854ef2a00e7950a8c6c6/ace-music-v1-flash-q8_0.gguf",
+    "quant": "q8_0",
+    "default": true,
+    "role": "main",
+    "product": "ace-music-v1-flash",
+    "size": 6772986560,
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "ace_music_v1_flash",
+    "folder": "ace_music_v1_flash",
+    "group": "ACE Music v1 Flash",
+    "name": "ACE Music v1 Flash (F16)",
+    "gguf": "ace-music-v1-flash-f16.gguf",
+    "url": "https://huggingface.co/audio-cpp/ACE-Music-V1-Flash-GGUF/resolve/992ec990d757354e82d0854ef2a00e7950a8c6c6/ace-music-v1-flash-f16.gguf",
+    "quant": "f16",
+    "default": false,
+    "role": "main",
+    "product": "ace-music-v1-flash",
+    "size": 10301629120,
+    "variant": "F16",
+    "note": "16-bit precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "gguf": "yue2-3b-bf16.gguf",
+    "name": "YuE2-3B (BF16)",
+    "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/d9585ee6abbf6cf322c75d52c3fc849a741ba67a/yue2-3b-bf16.gguf",
+    "folder": "yue2",
+    "model": "yue2",
+    "group": "YuE2 · choose one model",
+    "quant": "bf16",
+    "role": "main",
+    "default": true,
+    "product": "yue2",
+    "listing": {
+      "title": "YuE2",
+      "benefit": "Turn written lyrics into a vocal arrangement.",
+      "description": "Use symbolic planning for the musical structure or supply a melody. Pick a decoder below to complete the pipeline.",
+      "tags": [
+        "Vocals",
+        "Melody control"
+      ],
+      "color": "#bc91ff",
+      "art": 2
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-base-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 Base (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q5_K_M.gguf"
+    "size": 7261484576,
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "gguf": "yue2-3b-q8_0.gguf",
+    "name": "YuE2-3B (Q8_0)",
+    "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/d9585ee6abbf6cf322c75d52c3fc849a741ba67a/yue2-3b-q8_0.gguf",
+    "folder": "yue2",
+    "model": "yue2",
+    "group": "YuE2 · choose one model",
+    "quant": "q8_0",
+    "role": "main",
+    "default": true,
+    "product": "yue2",
+    "size": 4264195616,
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "gguf": "yue2-3b-q4_0.gguf",
+    "name": "YuE2-3B (Q4_0)",
+    "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/d9585ee6abbf6cf322c75d52c3fc849a741ba67a/yue2-3b-q4_0.gguf",
+    "folder": "yue2",
+    "model": "yue2",
+    "group": "YuE2 · choose one model",
+    "quant": "q4_0",
+    "role": "main",
+    "default": false,
+    "product": "yue2",
+    "size": 2665641504,
+    "variant": "Q4_0",
+    "note": "Lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "gguf": "yue2-vae-f32.gguf",
+    "name": "YuE2 VAE (F32, highest precision)",
+    "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/d9585ee6abbf6cf322c75d52c3fc849a741ba67a/yue2-vae-f32.gguf",
+    "folder": "yue2",
+    "model": "yue2",
+    "group": "YuE2 · choose one VAE",
+    "quant": "f32",
+    "role": "vae",
+    "default": false,
+    "product": "yue2",
+    "size": 530537760,
+    "variant": "F32",
+    "note": "Higher precision decoder",
+    "section": "Decoder · VAE"
+  },
+  {
+    "engine": "audio.cpp",
+    "gguf": "yue2-vae-f16.gguf",
+    "name": "YuE2 VAE (F16)",
+    "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/d9585ee6abbf6cf322c75d52c3fc849a741ba67a/yue2-vae-f16.gguf",
+    "folder": "yue2",
+    "model": "yue2",
+    "group": "YuE2 · choose one VAE",
+    "quant": "f16",
+    "role": "vae",
+    "default": true,
+    "product": "yue2",
+    "size": 265218656,
+    "variant": "F16",
+    "note": "16-bit precision",
+    "section": "Decoder · VAE"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "sa3_small_cpp",
+    "folder": "stable_audio_3_small_music",
+    "group": "Stable Audio 3 Small Music",
+    "name": "Stable Audio 3 Small Music (F16)",
+    "gguf": "stable-audio-3-small-music-f16.gguf",
+    "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Stable-Audio-3-Small-Music-GGUF/stable-audio-3-small-music-f16.gguf",
+    "quant": "f16",
+    "default": true,
+    "role": "main",
+    "product": "stable-audio-3-small-music",
+    "listing": {
+      "title": "Stable Audio 3 Small Music",
+      "benefit": "Sketch a beat or a short instrumental quickly.",
+      "description": "Generate loops, samples and music beds up to two minutes long. This is the Small Music edition.",
+      "tags": [
+        "Instrumental",
+        "Up to 2 min"
+      ],
+      "color": "#53d4b6",
+      "art": 3
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-base-Q6_K.gguf",
-        "name": "ACE-Step 1.5 Base (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q6_K.gguf"
+    "size": 2358473088,
+    "variant": "F16",
+    "note": "16-bit precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "sa3_small_cpp",
+    "folder": "stable_audio_3_small_music",
+    "group": "Stable Audio 3 Small Music",
+    "name": "Stable Audio 3 Small Music (Q8_0)",
+    "gguf": "stable-audio-3-small-music-q8_0.gguf",
+    "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Stable-Audio-3-Small-Music-GGUF/stable-audio-3-small-music-q8_0.gguf",
+    "quant": "q8_0",
+    "default": false,
+    "role": "main",
+    "product": "stable-audio-3-small-music",
+    "size": 1683576608,
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "minimax",
+    "folder": "minimax_music3",
+    "group": "MiniMax Music 3 · install all five",
+    "name": "MiniMax Music 3 language model q4 k",
+    "gguf": "language_model_q4_k.gguf",
+    "url": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF/resolve/46fe77f8bb395ccdbe797d784225f7b84866e7ce/language_model_q4_k.gguf",
+    "quant": "",
+    "default": true,
+    "role": "component",
+    "product": "minimax-music-3",
+    "listing": {
+      "title": "MiniMax Music 3",
+      "benefit": "Build a song around a verse and chorus.",
+      "description": "Start with a style prompt and optional lyrics. The five parts of this model install together.",
+      "tags": [
+        "Vocals",
+        "Instrumental"
+      ],
+      "color": "#ffae68",
+      "art": 4
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-base-Q8_0.gguf",
-        "name": "ACE-Step 1.5 Base (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-base-Q8_0.gguf"
+    "size": 7184471360,
+    "variant": "Q4_K",
+    "note": "Five required components"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "minimax",
+    "folder": "minimax_music3",
+    "group": "MiniMax Music 3 · install all five",
+    "name": "MiniMax Music 3 transformer q4 k",
+    "gguf": "transformer_q4_k.gguf",
+    "url": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF/resolve/46fe77f8bb395ccdbe797d784225f7b84866e7ce/transformer_q4_k.gguf",
+    "quant": "",
+    "default": true,
+    "role": "component",
+    "product": "minimax-music-3",
+    "size": 1396397600,
+    "variant": "Q4_K",
+    "note": "Five required components"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "minimax",
+    "folder": "minimax_music3",
+    "group": "MiniMax Music 3 · install all five",
+    "name": "MiniMax Music 3 rvq depth decoder q4 k",
+    "gguf": "rvq_depth_decoder_q4_k.gguf",
+    "url": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF/resolve/46fe77f8bb395ccdbe797d784225f7b84866e7ce/rvq_depth_decoder_q4_k.gguf",
+    "quant": "",
+    "default": true,
+    "role": "component",
+    "product": "minimax-music-3",
+    "size": 405752480,
+    "variant": "Q4_K",
+    "note": "Five required components"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "minimax",
+    "folder": "minimax_music3",
+    "group": "MiniMax Music 3 · install all five",
+    "name": "MiniMax Music 3 condition encoder",
+    "gguf": "condition_encoder.gguf",
+    "url": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF/resolve/46fe77f8bb395ccdbe797d784225f7b84866e7ce/condition_encoder.gguf",
+    "quant": "",
+    "default": true,
+    "role": "component",
+    "product": "minimax-music-3",
+    "size": 100678368,
+    "variant": "Q4_K",
+    "note": "Five required components"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "minimax",
+    "folder": "minimax_music3",
+    "group": "MiniMax Music 3 · install all five",
+    "name": "MiniMax Music 3 vocoder",
+    "gguf": "vocoder.gguf",
+    "url": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF/resolve/46fe77f8bb395ccdbe797d784225f7b84866e7ce/vocoder.gguf",
+    "quant": "",
+    "default": true,
+    "role": "component",
+    "product": "minimax-music-3",
+    "size": 216705376,
+    "variant": "Q4_K",
+    "note": "Five required components"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "sa3_medium_cpp",
+    "folder": "stable_audio_3_medium",
+    "group": "Stable Audio 3 Medium",
+    "name": "Stable Audio 3 Medium (F16)",
+    "gguf": "stable-audio-3-medium-f16.gguf",
+    "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Stable-Audio-3-Medium-GGUF/stable-audio-3-medium-f16.gguf",
+    "quant": "f16",
+    "default": true,
+    "role": "main",
+    "product": "stable-audio-3-medium",
+    "listing": {
+      "title": "Stable Audio 3 Medium",
+      "benefit": "Give a longer instrumental room to develop.",
+      "description": "Render up to 380 seconds from a text prompt with an eight-step generation process.",
+      "tags": [
+        "Instrumental",
+        "Long form"
+      ],
+      "color": "#75aaff",
+      "art": 5
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sft-BF16.gguf",
-        "name": "ACE-Step 1.5 SFT (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-BF16.gguf"
+    "size": 5834365856,
+    "variant": "F16",
+    "note": "16-bit precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "audio.cpp",
+    "model": "sa3_medium_cpp",
+    "folder": "stable_audio_3_medium",
+    "group": "Stable Audio 3 Medium",
+    "name": "Stable Audio 3 Medium (Q8_0)",
+    "gguf": "stable-audio-3-medium-q8_0.gguf",
+    "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Stable-Audio-3-Medium-GGUF/stable-audio-3-medium-q8_0.gguf",
+    "quant": "q8_0",
+    "default": false,
+    "role": "main",
+    "product": "stable-audio-3-medium",
+    "size": 3582601408,
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-BF16.gguf",
+    "name": "ACE-Step 1.5 Turbo (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-BF16.gguf",
+    "group": "ACE-Step 1.5 TURBO",
+    "model": "acestep_cpp",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-turbo",
+    "listing": {
+      "title": "ACE-Step 1.5 Turbo",
+      "benefit": "Try more ideas with a short sampling schedule.",
+      "description": "A fast starting point for comparing lyrics, tempo and styles across multiple seeds.",
+      "tags": [
+        "Vocals",
+        "Fast drafts"
+      ],
+      "color": "#f090c3",
+      "art": 6,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sft-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 SFT (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q4_K_M.gguf"
+    "size": 4791642080,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO",
+    "model": "acestep_cpp",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo",
+    "size": 1445710272,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO",
+    "model": "acestep_cpp",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo",
+    "size": 1700140224,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-Q6_K.gguf",
+    "name": "ACE-Step 1.5 Turbo (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-Q6_K.gguf",
+    "group": "ACE-Step 1.5 TURBO",
+    "model": "acestep_cpp",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-turbo",
+    "size": 1970472064,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-Q8_0.gguf",
+    "name": "ACE-Step 1.5 Turbo (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-Q8_0.gguf",
+    "group": "ACE-Step 1.5 TURBO",
+    "model": "acestep_cpp",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-turbo",
+    "size": 2549528000,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-turbo-BF16.gguf",
+    "name": "ACE-Step 1.5 XL Turbo (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-turbo-BF16.gguf",
+    "group": "ACE-Step 1.5 XL TURBO",
+    "model": "acestep_cpp_xl",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-xl-turbo",
+    "listing": {
+      "title": "ACE-Step 1.5 XL Turbo",
+      "benefit": "Use the XL model for quick vocal drafts.",
+      "description": "Explore arrangements with the larger model and a reduced sampling schedule. Allow extra memory for XL.",
+      "tags": [
+        "Vocals",
+        "Fast drafts"
+      ],
+      "color": "#febb62",
+      "art": 7,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sft-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 SFT (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q5_K_M.gguf"
+    "size": 9978530816,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-turbo-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 XL Turbo (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-turbo-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 XL TURBO",
+    "model": "acestep_cpp_xl",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-turbo",
+    "size": 2989922688,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-turbo-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 XL Turbo (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-turbo-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 XL TURBO",
+    "model": "acestep_cpp_xl",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-turbo",
+    "size": 3527566464,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-turbo-Q6_K.gguf",
+    "name": "ACE-Step 1.5 XL Turbo (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-turbo-Q6_K.gguf",
+    "group": "ACE-Step 1.5 XL TURBO",
+    "model": "acestep_cpp_xl",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-xl-turbo",
+    "size": 4098812992,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-turbo-Q8_0.gguf",
+    "name": "ACE-Step 1.5 XL Turbo (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-turbo-Q8_0.gguf",
+    "group": "ACE-Step 1.5 XL TURBO",
+    "model": "acestep_cpp_xl",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-xl-turbo",
+    "size": 5305828736,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sft-BF16.gguf",
+    "name": "ACE-Step 1.5 XL SFT (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sft-BF16.gguf",
+    "group": "ACE-Step 1.5 XL SFT",
+    "model": "acestep_cpp_sft",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft",
+    "listing": {
+      "title": "ACE-Step 1.5 XL SFT",
+      "benefit": "Fine-tune the sound with more sampling steps.",
+      "description": "Adjust guidance and step count when refining a detailed arrangement. The XL model uses more memory.",
+      "tags": [
+        "Vocals",
+        "Fine control"
+      ],
+      "color": "#859bff",
+      "art": 8,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sft-Q6_K.gguf",
-        "name": "ACE-Step 1.5 SFT (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q6_K.gguf"
+    "size": 9978530784,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sft-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 XL SFT (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sft-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 XL SFT",
+    "model": "acestep_cpp_sft",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft",
+    "size": 2989922656,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sft-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 XL SFT (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sft-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 XL SFT",
+    "model": "acestep_cpp_sft",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft",
+    "size": 3527566432,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sft-Q6_K.gguf",
+    "name": "ACE-Step 1.5 XL SFT (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sft-Q6_K.gguf",
+    "group": "ACE-Step 1.5 XL SFT",
+    "model": "acestep_cpp_sft",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft",
+    "size": 4098812960,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sft-Q8_0.gguf",
+    "name": "ACE-Step 1.5 XL SFT (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sft-Q8_0.gguf",
+    "group": "ACE-Step 1.5 XL SFT",
+    "model": "acestep_cpp_sft",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-xl-sft",
+    "size": 5305828704,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-base-BF16.gguf",
+    "name": "ACE-Step 1.5 XL Base (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-base-BF16.gguf",
+    "group": "ACE-Step 1.5 XL BASE",
+    "model": "acestep_cpp_xl_base",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-xl-base",
+    "listing": {
+      "title": "ACE-Step 1.5 XL Base",
+      "benefit": "Extend a track or replace a section.",
+      "description": "Studio uses this checkpoint for XL extension and inpainting. Install it before editing existing audio.",
+      "tags": [
+        "Editing",
+        "Extension"
+      ],
+      "color": "#6cd2ee",
+      "art": 9,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sft-Q8_0.gguf",
-        "name": "ACE-Step 1.5 SFT (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sft-Q8_0.gguf"
+    "size": 9978530784,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-base-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 XL Base (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-base-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 XL BASE",
+    "model": "acestep_cpp_xl_base",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-base",
+    "size": 2989922656,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-base-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 XL Base (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-base-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 XL BASE",
+    "model": "acestep_cpp_xl_base",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-base",
+    "size": 3527566432,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-base-Q6_K.gguf",
+    "name": "ACE-Step 1.5 XL Base (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-base-Q6_K.gguf",
+    "group": "ACE-Step 1.5 XL BASE",
+    "model": "acestep_cpp_xl_base",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-xl-base",
+    "size": 4098812960,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-base-Q8_0.gguf",
+    "name": "ACE-Step 1.5 XL Base (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-base-Q8_0.gguf",
+    "group": "ACE-Step 1.5 XL BASE",
+    "model": "acestep_cpp_xl_base",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-xl-base",
+    "size": 5305828704,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-base-BF16.gguf",
+    "name": "ACE-Step 1.5 Base (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-base-BF16.gguf",
+    "group": "ACE-Step 1.5 BASE",
+    "model": "extra:acestep-v15-base-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-base",
+    "listing": {
+      "title": "ACE-Step 1.5 Base",
+      "benefit": "Start with the original base checkpoint.",
+      "description": "Compare the base model against tuned versions with the same lyrics and tempo. Available under Extra.",
+      "tags": [
+        "Vocals",
+        "Base model"
+      ],
+      "color": "#a2ce75",
+      "art": 10,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sftturbo50-BF16.gguf",
-        "name": "ACE-Step 1.5 SFT Turbo50 (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sftturbo50-BF16.gguf"
+    "size": 4791642016,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-base-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 Base (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-base-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 BASE",
+    "model": "extra:acestep-v15-base-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-base",
+    "size": 1445710208,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-base-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 Base (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-base-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 BASE",
+    "model": "extra:acestep-v15-base-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-base",
+    "size": 1700140160,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-base-Q6_K.gguf",
+    "name": "ACE-Step 1.5 Base (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-base-Q6_K.gguf",
+    "group": "ACE-Step 1.5 BASE",
+    "model": "extra:acestep-v15-base-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-base",
+    "size": 1970472000,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-base-Q8_0.gguf",
+    "name": "ACE-Step 1.5 Base (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-base-Q8_0.gguf",
+    "group": "ACE-Step 1.5 BASE",
+    "model": "extra:acestep-v15-base-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-base",
+    "size": 2549527936,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sft-BF16.gguf",
+    "name": "ACE-Step 1.5 SFT (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sft-BF16.gguf",
+    "group": "ACE-Step 1.5 SFT",
+    "model": "extra:acestep-v15-sft-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-sft",
+    "listing": {
+      "title": "ACE-Step 1.5 SFT",
+      "benefit": "Refine a draft with adjustable guidance.",
+      "description": "Use a longer sampling schedule without the memory needs of the XL edition. Select it under Extra.",
+      "tags": [
+        "Vocals",
+        "Fine control"
+      ],
+      "color": "#db8acf",
+      "art": 11,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-sftturbo50-Q8_0.gguf",
-        "name": "ACE-Step 1.5 SFT Turbo50 (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-sftturbo50-Q8_0.gguf"
+    "size": 4791642016,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sft-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 SFT (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sft-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 SFT",
+    "model": "extra:acestep-v15-sft-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-sft",
+    "size": 1445710208,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sft-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 SFT (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sft-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 SFT",
+    "model": "extra:acestep-v15-sft-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-sft",
+    "size": 1700140160,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sft-Q6_K.gguf",
+    "name": "ACE-Step 1.5 SFT (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sft-Q6_K.gguf",
+    "group": "ACE-Step 1.5 SFT",
+    "model": "extra:acestep-v15-sft-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-sft",
+    "size": 1970472000,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sft-Q8_0.gguf",
+    "name": "ACE-Step 1.5 SFT (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sft-Q8_0.gguf",
+    "group": "ACE-Step 1.5 SFT",
+    "model": "extra:acestep-v15-sft-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-sft",
+    "size": 2549527936,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sftturbo50-BF16.gguf",
+    "name": "ACE-Step 1.5 SFT Turbo50 (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sftturbo50-BF16.gguf",
+    "group": "ACE-Step 1.5 SFTTURBO50",
+    "model": "extra:acestep-v15-sftturbo50-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-sft-turbo-50",
+    "listing": {
+      "title": "ACE-Step 1.5 SFT Turbo 50",
+      "benefit": "Compare an alternative to standard Turbo.",
+      "description": "Try this tuned checkpoint with a familiar prompt to compare the phrasing and instrumentation. Select it under Extra.",
+      "tags": [
+        "Vocals",
+        "Alternate mix"
+      ],
+      "color": "#60c9d0",
+      "art": 12,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-BF16.gguf",
-        "name": "ACE-Step 1.5 Turbo (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-BF16.gguf"
+    "size": 4791642016,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-sftturbo50-Q8_0.gguf",
+    "name": "ACE-Step 1.5 SFT Turbo50 (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-sftturbo50-Q8_0.gguf",
+    "group": "ACE-Step 1.5 SFTTURBO50",
+    "model": "extra:acestep-v15-sftturbo50-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-sft-turbo-50",
+    "size": 2549527936,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sftturbo50-BF16.gguf",
+    "name": "ACE-Step 1.5 XL SFT Turbo50 (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sftturbo50-BF16.gguf",
+    "group": "ACE-Step 1.5 XL SFTTURBO50",
+    "model": "extra:acestep-v15-xl-sftturbo50-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft-turbo-50",
+    "listing": {
+      "title": "ACE-Step 1.5 XL SFT Turbo 50",
+      "benefit": "Explore a tuned variant at XL scale.",
+      "description": "Compare this larger checkpoint with SFT Turbo 50 in Extra. Plan for more memory than the standard model.",
+      "tags": [
+        "Vocals",
+        "Alternate mix"
+      ],
+      "color": "#efaa8a",
+      "art": 13,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q4_K_M.gguf"
+    "size": 9978530816,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sftturbo50-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 XL SFT Turbo50 (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sftturbo50-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 XL SFTTURBO50",
+    "model": "extra:acestep-v15-xl-sftturbo50-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft-turbo-50",
+    "size": 2989922720,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sftturbo50-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 XL SFT Turbo50 (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sftturbo50-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 XL SFTTURBO50",
+    "model": "extra:acestep-v15-xl-sftturbo50-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft-turbo-50",
+    "size": 3527566496,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sftturbo50-Q6_K.gguf",
+    "name": "ACE-Step 1.5 XL SFT Turbo50 (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sftturbo50-Q6_K.gguf",
+    "group": "ACE-Step 1.5 XL SFTTURBO50",
+    "model": "extra:acestep-v15-xl-sftturbo50-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-xl-sft-turbo-50",
+    "size": 4098813024,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-xl-sftturbo50-Q8_0.gguf",
+    "name": "ACE-Step 1.5 XL SFT Turbo50 (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-xl-sftturbo50-Q8_0.gguf",
+    "group": "ACE-Step 1.5 XL SFTTURBO50",
+    "model": "extra:acestep-v15-xl-sftturbo50-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-xl-sft-turbo-50",
+    "size": 5305828768,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-continuous-BF16.gguf",
+    "name": "ACE-Step 1.5 Turbo Continuous (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-continuous-BF16.gguf",
+    "group": "ACE-Step 1.5 TURBO CONTINUOUS",
+    "model": "extra:acestep-v15-turbo-continuous-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-turbo-continuous",
+    "listing": {
+      "title": "ACE-Step 1.5 Turbo Continuous",
+      "benefit": "Explore a continuous sampling schedule.",
+      "description": "Use this variant under Extra to compare how the same prompt develops with a different schedule.",
+      "tags": [
+        "Vocals",
+        "Experimental"
+      ],
+      "color": "#aca1fa",
+      "art": 14,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q5_K_M.gguf"
+    "size": 4791642080,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-continuous-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Continuous (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-continuous-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO CONTINUOUS",
+    "model": "extra:acestep-v15-turbo-continuous-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-continuous",
+    "size": 1445710240,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-continuous-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Continuous (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-continuous-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO CONTINUOUS",
+    "model": "extra:acestep-v15-turbo-continuous-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-continuous",
+    "size": 1700140192,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-continuous-Q6_K.gguf",
+    "name": "ACE-Step 1.5 Turbo Continuous (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-continuous-Q6_K.gguf",
+    "group": "ACE-Step 1.5 TURBO CONTINUOUS",
+    "model": "extra:acestep-v15-turbo-continuous-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-turbo-continuous",
+    "size": 1970472032,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-continuous-Q8_0.gguf",
+    "name": "ACE-Step 1.5 Turbo Continuous (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-continuous-Q8_0.gguf",
+    "group": "ACE-Step 1.5 TURBO CONTINUOUS",
+    "model": "extra:acestep-v15-turbo-continuous-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-turbo-continuous",
+    "size": 2549527968,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift1-BF16.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift1 (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift1-BF16.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT1",
+    "model": "extra:acestep-v15-turbo-shift1-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-1",
+    "listing": {
+      "title": "ACE-Step 1.5 Turbo Shift 1",
+      "benefit": "Try the lower shift setting.",
+      "description": "Compare with Shift 3 using the same seed to hear the effect of a different noise schedule. Available under Extra.",
+      "tags": [
+        "Vocals",
+        "Experimental"
+      ],
+      "color": "#95c3ff",
+      "art": 15,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-Q6_K.gguf",
-        "name": "ACE-Step 1.5 Turbo (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q6_K.gguf"
+    "size": 4791642048,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift1-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift1 (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift1-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT1",
+    "model": "extra:acestep-v15-turbo-shift1-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-1",
+    "size": 1445710240,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift1-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift1 (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift1-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT1",
+    "model": "extra:acestep-v15-turbo-shift1-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-1",
+    "size": 1700140192,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift1-Q6_K.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift1 (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift1-Q6_K.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT1",
+    "model": "extra:acestep-v15-turbo-shift1-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-1",
+    "size": 1970472032,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift1-Q8_0.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift1 (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift1-Q8_0.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT1",
+    "model": "extra:acestep-v15-turbo-shift1-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-turbo-shift-1",
+    "size": 2549527968,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift3-BF16.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift3 (BF16)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift3-BF16.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT3",
+    "model": "extra:acestep-v15-turbo-shift3-BF16.gguf",
+    "quant": "BF16",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-3",
+    "listing": {
+      "title": "ACE-Step 1.5 Turbo Shift 3",
+      "benefit": "Explore a higher shift setting.",
+      "description": "Pair this with Shift 1 in Extra to compare timing and texture under a different noise schedule.",
+      "tags": [
+        "Vocals",
+        "Experimental"
+      ],
+      "color": "#f8a7bd",
+      "art": 16,
+      "requires": [
+        "acestep_shared"
+      ]
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-Q8_0.gguf",
-        "name": "ACE-Step 1.5 Turbo (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-Q8_0.gguf"
+    "size": 4791642048,
+    "role": "main",
+    "variant": "BF16",
+    "note": "Full 16-bit weights",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift3-Q4_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift3 (Q4_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift3-Q4_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT3",
+    "model": "extra:acestep-v15-turbo-shift3-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-3",
+    "size": 1445710240,
+    "role": "main",
+    "variant": "Q4_K_M",
+    "note": "Compact · lowest memory use",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift3-Q5_K_M.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift3 (Q5_K_M)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift3-Q5_K_M.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT3",
+    "model": "extra:acestep-v15-turbo-shift3-Q5_K_M.gguf",
+    "quant": "Q5_K_M",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-3",
+    "size": 1700140192,
+    "role": "main",
+    "variant": "Q5_K_M",
+    "note": "Compact with extra precision",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift3-Q6_K.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift3 (Q6_K)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift3-Q6_K.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT3",
+    "model": "extra:acestep-v15-turbo-shift3-Q6_K.gguf",
+    "quant": "Q6_K",
+    "default": false,
+    "product": "ace-step-1.5-turbo-shift-3",
+    "size": 1970472032,
+    "role": "main",
+    "variant": "Q6_K",
+    "note": "More precision than Q5",
+    "section": "Quantization"
+  },
+  {
+    "engine": "acestep.cpp",
+    "gguf": "acestep-v15-turbo-shift3-Q8_0.gguf",
+    "name": "ACE-Step 1.5 Turbo Shift3 (Q8_0)",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-v15-turbo-shift3-Q8_0.gguf",
+    "group": "ACE-Step 1.5 TURBO SHIFT3",
+    "model": "extra:acestep-v15-turbo-shift3-Q8_0.gguf",
+    "quant": "Q8_0",
+    "default": true,
+    "product": "ace-step-1.5-turbo-shift-3",
+    "size": 2549527968,
+    "role": "main",
+    "variant": "Q8_0",
+    "note": "Balanced size and precision",
+    "section": "Quantization"
+  },
+  {
+    "gguf": "acestep-5Hz-lm-4B-Q8_0.gguf",
+    "engine": "acestep.cpp",
+    "model": "acestep_shared",
+    "role": "component",
+    "name": "acestep-5Hz-lm-4B-Q8_0",
+    "group": "ACE-Step 1.5 · shared files",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/acestep-5Hz-lm-4B-Q8_0.gguf",
+    "product": "acestep_shared",
+    "listing": {
+      "title": "ACE-Step 1.5 shared files",
+      "benefit": "Install the common files for ACE-Step once.",
+      "description": "Includes the language model, text embedding model and audio decoder. These files are shared across ACE-Step checkpoints.",
+      "tags": [
+        "Dependencies",
+        "Shared files"
+      ],
+      "color": "#a9b9cc",
+      "art": 17
     },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-continuous-BF16.gguf",
-        "name": "ACE-Step 1.5 Turbo Continuous (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-continuous-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Continuous (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-continuous-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Continuous (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-continuous-Q6_K.gguf",
-        "name": "ACE-Step 1.5 Turbo Continuous (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-continuous-Q8_0.gguf",
-        "name": "ACE-Step 1.5 Turbo Continuous (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-continuous-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift1-BF16.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift1 (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift1-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift1 (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift1-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift1 (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift1-Q6_K.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift1 (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift1-Q8_0.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift1 (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift1-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift3-BF16.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift3 (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift3-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift3 (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift3-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift3 (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift3-Q6_K.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift3 (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-turbo-shift3-Q8_0.gguf",
-        "name": "ACE-Step 1.5 Turbo Shift3 (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-turbo-shift3-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-base-BF16.gguf",
-        "name": "ACE-Step 1.5 XL Base (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-base-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 XL Base (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-base-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 XL Base (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-base-Q6_K.gguf",
-        "name": "ACE-Step 1.5 XL Base (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-base-Q8_0.gguf",
-        "name": "ACE-Step 1.5 XL Base (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-base-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sft-BF16.gguf",
-        "name": "ACE-Step 1.5 XL SFT (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sft-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 XL SFT (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sft-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 XL SFT (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sft-Q6_K.gguf",
-        "name": "ACE-Step 1.5 XL SFT (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sft-Q8_0.gguf",
-        "name": "ACE-Step 1.5 XL SFT (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sft-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sftturbo50-BF16.gguf",
-        "name": "ACE-Step 1.5 XL SFT Turbo50 (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sftturbo50-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 XL SFT Turbo50 (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sftturbo50-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 XL SFT Turbo50 (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sftturbo50-Q6_K.gguf",
-        "name": "ACE-Step 1.5 XL SFT Turbo50 (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-sftturbo50-Q8_0.gguf",
-        "name": "ACE-Step 1.5 XL SFT Turbo50 (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-sftturbo50-Q8_0.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-turbo-BF16.gguf",
-        "name": "ACE-Step 1.5 XL Turbo (BF16)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-BF16.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-turbo-Q4_K_M.gguf",
-        "name": "ACE-Step 1.5 XL Turbo (Q4_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q4_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-turbo-Q5_K_M.gguf",
-        "name": "ACE-Step 1.5 XL Turbo (Q5_K_M)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q5_K_M.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-turbo-Q6_K.gguf",
-        "name": "ACE-Step 1.5 XL Turbo (Q6_K)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q6_K.gguf"
-    },
-    {
-        "engine": "acestep.cpp",
-        "gguf": "acestep-v15-xl-turbo-Q8_0.gguf",
-        "name": "ACE-Step 1.5 XL Turbo (Q8_0)",
-        "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main/acestep-v15-xl-turbo-Q8_0.gguf"
-    },
-    {
-        "engine": "audio.cpp",
-        "gguf": "yue2-3b-bf16.gguf",
-        "name": "YuE2-3B (BF16)",
-        "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/main/yue2-3b-bf16.gguf"
-    },
-    {
-        "engine": "audio.cpp",
-        "gguf": "yue2-3b-q8_0.gguf",
-        "name": "YuE2-3B (Q8_0)",
-        "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/main/yue2-3b-q8_0.gguf"
-    },
-    {
-        "engine": "audio.cpp",
-        "gguf": "yue2-3b-q4_0.gguf",
-        "name": "YuE2-3B (Q4_0)",
-        "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/main/yue2-3b-q4_0.gguf"
-    },
-    {
-        "engine": "audio.cpp",
-        "gguf": "yue2-vae-f32.gguf",
-        "name": "YuE2 VAE (F32, highest precision)",
-        "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/main/yue2-vae-f32.gguf"
-    },
-    {
-        "engine": "audio.cpp",
-        "gguf": "yue2-vae-f16.gguf",
-        "name": "YuE2 VAE (F16)",
-        "url": "https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/main/yue2-vae-f16.gguf"
-    }
+    "size": 4457323648,
+    "variant": "Shared bundle",
+    "note": "Three shared components"
+  },
+  {
+    "gguf": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "engine": "acestep.cpp",
+    "model": "acestep_shared",
+    "role": "component",
+    "name": "Qwen3-Embedding-0.6B-Q8_0",
+    "group": "ACE-Step 1.5 · shared files",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "product": "acestep_shared",
+    "size": 784144960,
+    "variant": "Shared bundle",
+    "note": "Three shared components"
+  },
+  {
+    "gguf": "vae-BF16.gguf",
+    "engine": "acestep.cpp",
+    "model": "acestep_shared",
+    "role": "component",
+    "name": "vae-BF16",
+    "group": "ACE-Step 1.5 · shared files",
+    "url": "https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/666ac70204440867d8c01ba4b119cc79c95b370a/vae-BF16.gguf",
+    "product": "acestep_shared",
+    "size": 337420928,
+    "variant": "Shared bundle",
+    "note": "Three shared components"
+  }
 ]
